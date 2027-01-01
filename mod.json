@@ -1,10 +1,9 @@
 {
-	"geode": "3.0.0-beta.5",
+	"geode": "6.2.1",
 	"gd": {
-		"win": "2.206",
-		"android": "2.206"
+		"android": "2.2091"
 	},
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"id": "xanii.auto_music_sync",
 	"name": "Auto Music Sync",
 	"developer": "Xanii",
